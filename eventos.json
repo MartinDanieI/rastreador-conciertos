@@ -1218,6 +1218,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/demasiado-cerca-live-edson-velandia": {
+      "fuente": "tuboleta",
+      "artista": "Demasiado Cerca Live - Edson Velandia",
+      "evento": "Demasiado Cerca Live - Edson Velandia",
+      "fecha": "2026-12-03",
+      "hora": "19:30",
+      "ciudad": "Bucaramanga",
+      "lugar": "Teatro Escuela",
+      "link": "https://www.tuboleta.com/es/eventos/demasiado-cerca-live-edson-velandia",
+      "preventa": null,
+      "artista_norm": "demasiado cerca live edson velandia",
+      "municipio": null,
+      "detectado": "2026-11-28T21:30:13+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/despecho-2-voces": {
       "fuente": "tuboleta",
       "artista": "DESPECHO A 2 VOCES",
