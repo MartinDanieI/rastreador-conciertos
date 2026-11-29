@@ -2120,6 +2120,20 @@
       "municipio": null,
       "detectado": "2026-11-26T14:30:14+00:00"
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/juan-gabriel-sinfonico-dia-de-las-madres": {
+      "fuente": "tuboleta",
+      "artista": "\"Juan Gabriel Sinfónico - Día de las Madres\"",
+      "evento": "\"Juan Gabriel Sinfónico - Día de las Madres\"",
+      "fecha": "2027-05-08",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Jorge Eliécer Gaitán",
+      "link": "https://www.tuboleta.com/es/eventos/juan-gabriel-sinfonico-dia-de-las-madres",
+      "preventa": null,
+      "artista_norm": "juan gabriel sinfonico dia de las madres",
+      "municipio": null,
+      "detectado": "2026-11-29T21:00:16+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/juan-manuel-echeverri-colombia-piano-jazz": {
       "fuente": "tuboleta",
       "artista": "Juan Manuel Echeverri (Colombia), piano jazz",
