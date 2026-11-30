@@ -2228,14 +2228,14 @@
       "lugar": "Teatro Jorge Eliécer Gaitán",
       "link": "https://www.tuboleta.com/es/eventos/k-pop-sinfonico",
       "preventa": "2026-11-30T10:00",
+      "artista_norm": "k pop sinfonico",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa",
           "inicio": "2026-11-30T10:00"
         }
       ],
-      "artista_norm": "k pop sinfonico",
-      "municipio": null,
       "detectado": "2026-11-30T14:00:17+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/kaseo-camisa-de-fuerza-latam-2027": {
@@ -3541,6 +3541,26 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/queens-stone-age-2027": {
+      "fuente": "tuboleta",
+      "artista": "QUEENS OF THE STONE AGE",
+      "evento": "QUEENS OF THE STONE AGE | PERFECT WORLD TOUR",
+      "fecha": "2027-03-10",
+      "hora": "20:00",
+      "ciudad": "Bogotá",
+      "lugar": "El Corazón de Bogotá - Arena",
+      "link": "https://www.tuboleta.com/es/eventos/queens-stone-age-2027",
+      "preventa": "2026-12-02T10:00",
+      "preventas": [
+        {
+          "nombre": "Preventa Bancos AVAL",
+          "inicio": "2026-12-02T10:00"
+        }
+      ],
+      "artista_norm": "queens of the stone age",
+      "municipio": null,
+      "detectado": "2026-11-30T14:30:16+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/ricardo-montaner-el-ultimo-regreso-tour-una-vuelta-mas-para-que-seas-feliz-bogota": {
       "fuente": "tuboleta",
