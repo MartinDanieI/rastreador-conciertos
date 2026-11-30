@@ -3886,6 +3886,8 @@
       "lugar": "El Corazón de Bogotá - Arena",
       "link": "https://www.tuboleta.com/es/eventos/tiesto-colombia-tour-2027-bogota",
       "preventa": "2026-12-01T11:00",
+      "artista_norm": "tiesto",
+      "municipio": null,
       "precio_desde": 144300,
       "preventas": [
         {
@@ -3893,8 +3895,6 @@
           "inicio": "2026-12-01T11:00"
         }
       ],
-      "artista_norm": "tiesto",
-      "municipio": null,
       "detectado": "2026-11-30T19:30:14+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/tiesto-colombia-tour-2027-medellin": {
@@ -3907,6 +3907,8 @@
       "lugar": "DAVIarena",
       "link": "https://www.tuboleta.com/es/eventos/tiesto-colombia-tour-2027-medellin",
       "preventa": "2026-12-01T11:00",
+      "artista_norm": "tiesto",
+      "municipio": null,
       "precio_desde": 170400,
       "preventas": [
         {
@@ -3922,8 +3924,6 @@
           "inicio": "2026-12-03T10:59"
         }
       ],
-      "artista_norm": "tiesto",
-      "municipio": null,
       "detectado": "2026-11-30T19:30:14+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/till-lindemann-2027": {
