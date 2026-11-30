@@ -2218,6 +2218,26 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/k-pop-sinfonico": {
+      "fuente": "tuboleta",
+      "artista": "K-POP SINFÓNICO",
+      "evento": "K-POP SINFÓNICO",
+      "fecha": "2027-08-07",
+      "hora": "19:00",
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Jorge Eliécer Gaitán",
+      "link": "https://www.tuboleta.com/es/eventos/k-pop-sinfonico",
+      "preventa": "2026-11-30T10:00",
+      "preventas": [
+        {
+          "nombre": "Preventa",
+          "inicio": "2026-11-30T10:00"
+        }
+      ],
+      "artista_norm": "k pop sinfonico",
+      "municipio": null,
+      "detectado": "2026-11-30T14:00:17+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/kaseo-camisa-de-fuerza-latam-2027": {
       "fuente": "tuboleta",
       "artista": "KASE.O",
