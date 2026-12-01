@@ -1,5 +1,5 @@
 {
-  "latido": "2026-11-30",
+  "latido": "2026-12-01",
   "fallas": {},
   "eventos": {
     "tuboleta:https://www.tuboleta.com/es/eventos/01-gran-concierto-de-apertura": {
@@ -1096,6 +1096,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/concierto-para-piano-y-orquesta": {
+      "fuente": "tuboleta",
+      "artista": "Concierto para piano y orquesta",
+      "evento": "Concierto para piano y orquesta",
+      "fecha": "2026-12-12",
+      "hora": "19:00",
+      "ciudad": "Bogotá",
+      "lugar": "Auditorio Fabio Lozano",
+      "link": "https://www.tuboleta.com/es/eventos/concierto-para-piano-y-orquesta",
+      "preventa": null,
+      "artista_norm": "concierto para piano y orquesta",
+      "municipio": null,
+      "detectado": "2026-12-01T13:00:18+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/concierto-recital-ana-mercedes-vivas-mujeres-con-corazon-de-pajaro-conmemoracion-25-n": {
       "fuente": "tuboleta",
