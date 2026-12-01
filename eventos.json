@@ -3449,6 +3449,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/patrick-watson-uh-oh-tour": {
+      "fuente": "tuboleta",
+      "artista": "PATRICK WATSON UH OH TOUR",
+      "evento": "PATRICK WATSON UH OH TOUR",
+      "fecha": "2027-04-02",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/patrick-watson-uh-oh-tour",
+      "preventa": null,
+      "artista_norm": "patrick watson uh oh tour",
+      "municipio": null,
+      "detectado": "2026-12-01T18:00:17+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/pedro-capo-fulanito-tour-2027": {
       "fuente": "tuboleta",
       "artista": "PEDRO CAPÓ",
