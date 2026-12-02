@@ -502,6 +502,26 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/babymonster-2027": {
+      "fuente": "tuboleta",
+      "artista": "BABYMONSTER",
+      "evento": "BABYMONSTER | CHOOM WORLD TOUR",
+      "fecha": "2027-03-14",
+      "hora": "19:30",
+      "ciudad": "Bogotá",
+      "lugar": "El Corazón de Bogotá - Arena",
+      "link": "https://www.tuboleta.com/es/eventos/babymonster-2027",
+      "preventa": "2026-12-09T10:00",
+      "preventas": [
+        {
+          "nombre": "Preventa Weverse",
+          "inicio": "2026-12-09T10:00"
+        }
+      ],
+      "artista_norm": "babymonster",
+      "municipio": null,
+      "detectado": "2026-12-02T15:00:19+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/bach-mozart-no-5-orquesta-de-camara-de-mujeres": {
       "fuente": "tuboleta",
       "artista": "Bach a Mozart No. 5 Orquesta de Cámara de Mujeres",
