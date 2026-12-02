@@ -560,7 +560,7 @@
     "tuboleta:https://www.tuboleta.com/es/eventos/ballet-cascanueces-1": {
       "fuente": "tuboleta",
       "artista": "BALLET CASCANUECES",
-      "evento": "BALLET CASCANUECES",
+      "evento": "BALLET CASCANUECES (AGOTADO)",
       "fecha": "2026-12-04",
       "hora": null,
       "ciudad": "Medellín",
@@ -3662,14 +3662,14 @@
       "lugar": "DAVIarena",
       "link": "https://www.tuboleta.com/es/eventos/rels-b-medellin-2027",
       "preventa": "2026-12-02T15:00",
+      "artista_norm": "rels b",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa DAVIarena",
           "inicio": "2026-12-02T15:00"
         }
       ],
-      "artista_norm": "rels b",
-      "municipio": null,
       "detectado": "2026-12-02T19:00:21+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/ricardo-montaner-el-ultimo-regreso-tour-una-vuelta-mas-para-que-seas-feliz-bogota": {
