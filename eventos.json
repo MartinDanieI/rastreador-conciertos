@@ -512,14 +512,14 @@
       "lugar": "El Corazón de Bogotá - Arena",
       "link": "https://www.tuboleta.com/es/eventos/babymonster-2027",
       "preventa": "2026-12-09T10:00",
+      "artista_norm": "babymonster",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa Weverse",
           "inicio": "2026-12-09T10:00"
         }
       ],
-      "artista_norm": "babymonster",
-      "municipio": null,
       "detectado": "2026-12-02T15:00:19+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/bach-mozart-no-5-orquesta-de-camara-de-mujeres": {
