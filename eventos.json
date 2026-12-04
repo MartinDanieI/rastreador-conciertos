@@ -1735,6 +1735,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/festival-reyes-de-la-balada-3": {
+      "fuente": "tuboleta",
+      "artista": "FESTIVAL REYES DE LA BALADA 3",
+      "evento": "FESTIVAL REYES DE LA BALADA 3",
+      "fecha": "2027-02-20",
+      "hora": null,
+      "ciudad": "Medellín",
+      "lugar": "Coliseo Polideportivo Sur de Envigado",
+      "link": "https://www.tuboleta.com/es/eventos/festival-reyes-de-la-balada-3",
+      "preventa": null,
+      "artista_norm": "festival reyes de la balada 3",
+      "municipio": "Envigado",
+      "detectado": "2026-12-04T22:30:13+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/fidelio-opera-de-ludwig-van-beethoven": {
       "fuente": "tuboleta",
       "artista": "Fidelio - Ópera de Ludwig van Beethoven",
