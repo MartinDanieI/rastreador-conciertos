@@ -2669,6 +2669,8 @@
       "lugar": "DAVIarena",
       "link": "https://www.tuboleta.com/es/eventos/la-solar-navidena",
       "preventa": "2026-12-07T10:00",
+      "artista_norm": "nejo",
+      "municipio": null,
       "precio_desde": 119000,
       "preventas": [
         {
@@ -2688,8 +2690,6 @@
           "inicio": "2026-12-09T09:59"
         }
       ],
-      "artista_norm": "nejo",
-      "municipio": null,
       "detectado": "2026-12-07T15:00:20+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/la-ultima": {
