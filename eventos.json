@@ -3288,6 +3288,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/nelson-velasquez-noche-de-mis-exitos-segunda-fecha": {
+      "fuente": "tuboleta",
+      "artista": "NELSON VELÁSQUEZ",
+      "evento": "NELSON VELÁSQUEZ | NOCHE DE MIS ÉXITOS - SEGUNDA FECHA",
+      "fecha": "2027-03-20",
+      "hora": "18:00",
+      "ciudad": "Bogotá",
+      "lugar": "El Corazón de Bogotá - Arena",
+      "link": "https://www.tuboleta.com/es/eventos/nelson-velasquez-noche-de-mis-exitos-segunda-fecha",
+      "preventa": null,
+      "artista_norm": "nelson velasquez",
+      "municipio": null,
+      "detectado": "2026-12-07T14:00:16+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/neverland-tributo-michael-jackson": {
       "fuente": "tuboleta",
       "artista": "NEVERLAND - TRIBUTO A MICHAEL JACKSON",
