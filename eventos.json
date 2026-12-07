@@ -2659,6 +2659,39 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/la-solar-navidena": {
+      "fuente": "tuboleta",
+      "artista": "Ñejo",
+      "evento": "LA SOLAR NAVIDEÑA",
+      "fecha": "2026-12-18",
+      "hora": "20:00",
+      "ciudad": "Medellín",
+      "lugar": "DAVIarena",
+      "link": "https://www.tuboleta.com/es/eventos/la-solar-navidena",
+      "preventa": "2026-12-07T10:00",
+      "precio_desde": 119000,
+      "preventas": [
+        {
+          "nombre": "Preventa DAVIarena desde el",
+          "inicio": "2026-12-07T10:00"
+        },
+        {
+          "nombre": "Preventa DAVIarena",
+          "inicio": "2026-12-07T10:00"
+        },
+        {
+          "nombre": "preventa DAVIarena va del",
+          "inicio": "2026-12-07T10:00"
+        },
+        {
+          "nombre": "Preventa DAVIarena Hasta el",
+          "inicio": "2026-12-09T09:59"
+        }
+      ],
+      "artista_norm": "nejo",
+      "municipio": null,
+      "detectado": "2026-12-07T15:00:20+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/la-ultima": {
       "fuente": "tuboleta",
       "artista": "LA ÚLTIMA DEL AÑO",
