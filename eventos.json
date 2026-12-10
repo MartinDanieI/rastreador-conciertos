@@ -3912,6 +3912,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/servando-y-florentino-2027": {
+      "fuente": "tuboleta",
+      "artista": "SERVANDO Y FLORENTINO",
+      "evento": "SERVANDO Y FLORENTINO | SE BUSCAN VIVOS O INMORTALES",
+      "fecha": "2027-03-05",
+      "hora": "21:00",
+      "ciudad": "Bogotá",
+      "lugar": "El Corazón de Bogotá - Arena",
+      "link": "https://www.tuboleta.com/es/eventos/servando-y-florentino-2027",
+      "preventa": null,
+      "artista_norm": "servando y florentino",
+      "municipio": null,
+      "detectado": "2026-12-10T16:00:21+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/siddhartha-tu-y-yo-y-tour-2027": {
       "fuente": "tuboleta",
       "artista": "SIDDHARTHA",
