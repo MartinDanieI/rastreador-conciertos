@@ -790,6 +790,71 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/camilo-tour-2027-bucaramanga": {
+      "fuente": "tuboleta",
+      "artista": "CAMILO",
+      "evento": "CAMILO | TOUR 2027 - BUCARAMANGA",
+      "fecha": "2027-04-28",
+      "hora": "20:00",
+      "ciudad": "Bucaramanga",
+      "lugar": "Centro de Eventos CENFER",
+      "link": "https://www.tuboleta.com/es/eventos/camilo-tour-2027-bucaramanga",
+      "preventa": "2026-12-14T10:00",
+      "preventas": [
+        {
+          "nombre": "Preventa",
+          "inicio": "2026-12-14T10:00"
+        }
+      ],
+      "artista_norm": "camilo",
+      "municipio": null,
+      "detectado": "2026-12-10T22:00:17+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/camilo-tour-2027-manizales": {
+      "fuente": "tuboleta",
+      "artista": "CAMILO",
+      "evento": "CAMILO | TOUR 2027 - MANIZALES",
+      "fecha": "2027-04-24",
+      "hora": "20:00",
+      "ciudad": "Manizales",
+      "lugar": "PLAZA DE TOROS DE MANIZALES",
+      "link": "https://www.tuboleta.com/es/eventos/camilo-tour-2027-manizales",
+      "preventa": "2026-12-14T10:00",
+      "preventas": [
+        {
+          "nombre": "Preventa",
+          "inicio": "2026-12-14T10:00"
+        }
+      ],
+      "artista_norm": "camilo",
+      "municipio": null,
+      "detectado": "2026-12-10T22:00:17+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/camilo-tour-2027-medellin": {
+      "fuente": "tuboleta",
+      "artista": "Camilo",
+      "evento": "CAMILO | TOUR 2027 - MEDELLÍN",
+      "fecha": "2027-04-30",
+      "hora": "20:00",
+      "ciudad": "Medellín",
+      "lugar": "DAVIarena",
+      "link": "https://www.tuboleta.com/es/eventos/camilo-tour-2027-medellin",
+      "preventa": "2026-12-14T10:00",
+      "precio_desde": 108200,
+      "preventas": [
+        {
+          "nombre": "Preventa DAVIarena",
+          "inicio": "2026-12-14T10:00"
+        },
+        {
+          "nombre": "Preventa DAVIarena va del",
+          "inicio": "2026-12-14T10:00"
+        }
+      ],
+      "artista_norm": "camilo",
+      "municipio": null,
+      "detectado": "2026-12-10T22:00:17+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/carlos-rivera-medellin": {
       "fuente": "tuboleta",
       "artista": "CARLOS RIVERA MEDELLÍN",
