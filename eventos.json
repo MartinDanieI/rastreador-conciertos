@@ -800,14 +800,14 @@
       "lugar": "Centro de Eventos CENFER",
       "link": "https://www.tuboleta.com/es/eventos/camilo-tour-2027-bucaramanga",
       "preventa": "2026-12-14T10:00",
+      "artista_norm": "camilo",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa",
           "inicio": "2026-12-14T10:00"
         }
       ],
-      "artista_norm": "camilo",
-      "municipio": null,
       "detectado": "2026-12-10T22:00:17+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/camilo-tour-2027-manizales": {
@@ -820,14 +820,14 @@
       "lugar": "PLAZA DE TOROS DE MANIZALES",
       "link": "https://www.tuboleta.com/es/eventos/camilo-tour-2027-manizales",
       "preventa": "2026-12-14T10:00",
+      "artista_norm": "camilo",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa",
           "inicio": "2026-12-14T10:00"
         }
       ],
-      "artista_norm": "camilo",
-      "municipio": null,
       "detectado": "2026-12-10T22:00:17+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/camilo-tour-2027-medellin": {
@@ -840,6 +840,8 @@
       "lugar": "DAVIarena",
       "link": "https://www.tuboleta.com/es/eventos/camilo-tour-2027-medellin",
       "preventa": "2026-12-14T10:00",
+      "artista_norm": "camilo",
+      "municipio": null,
       "precio_desde": 108200,
       "preventas": [
         {
@@ -851,8 +853,6 @@
           "inicio": "2026-12-14T10:00"
         }
       ],
-      "artista_norm": "camilo",
-      "municipio": null,
       "detectado": "2026-12-10T22:00:17+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/carlos-rivera-medellin": {
