@@ -2437,6 +2437,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/katie-james-bajo-mi-corteza": {
+      "fuente": "tuboleta",
+      "artista": "“Katie James” Bajo mi corteza",
+      "evento": "“Katie James” Bajo mi corteza",
+      "fecha": "2027-02-20",
+      "hora": "18:00",
+      "ciudad": "Bogotá",
+      "lugar": "Universidad de la Sabana",
+      "link": "https://www.tuboleta.com/es/eventos/katie-james-bajo-mi-corteza",
+      "preventa": null,
+      "artista_norm": "katie james bajo mi corteza",
+      "municipio": "Chía",
+      "detectado": "2026-12-11T21:30:16+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/katseye-tribute-experience-latam-tour-bogota": {
       "fuente": "tuboleta",
       "artista": "KATSEYE - THE TRIBUTE EXPERIENCE LATAM TOUR",
