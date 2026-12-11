@@ -1843,6 +1843,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/farruko-resurge": {
+      "fuente": "tuboleta",
+      "artista": "FARRUKO",
+      "evento": "FARRUKO | RESURGE",
+      "fecha": "2027-06-04",
+      "hora": "20:00",
+      "ciudad": "Bogotá",
+      "lugar": "El Corazón de Bogotá - Arena",
+      "link": "https://www.tuboleta.com/es/eventos/farruko-resurge",
+      "preventa": null,
+      "artista_norm": "farruko",
+      "municipio": null,
+      "detectado": "2026-12-11T17:30:15+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/festival-reyes-de-la-balada-3": {
       "fuente": "tuboleta",
       "artista": "FESTIVAL REYES DE LA BALADA 3",
