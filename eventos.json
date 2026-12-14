@@ -2000,14 +2000,14 @@
       "lugar": "El Corazón de Bogotá - Arena",
       "link": "https://www.tuboleta.com/es/eventos/gilberto-santa-rosa-la-media-vuelta-bogota",
       "preventa": "2026-12-15T10:00",
+      "artista_norm": "gilberto santa rosa",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa",
           "inicio": "2026-12-15T10:00"
         }
       ],
-      "artista_norm": "gilberto santa rosa",
-      "municipio": null,
       "detectado": "2026-12-14T17:00:22+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/gilberto-santa-rosa-la-media-vuelta-medellin": {
@@ -2020,6 +2020,8 @@
       "lugar": "DAVIarena",
       "link": "https://www.tuboleta.com/es/eventos/gilberto-santa-rosa-la-media-vuelta-medellin",
       "preventa": "2026-12-15T10:00",
+      "artista_norm": "gilberto santa rosa",
+      "municipio": null,
       "precio_desde": 163500,
       "preventas": [
         {
@@ -2031,8 +2033,6 @@
           "inicio": "2026-12-15T10:00"
         }
       ],
-      "artista_norm": "gilberto santa rosa",
-      "municipio": null,
       "detectado": "2026-12-14T17:00:22+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/gran-cierre-carmina-burana": {
