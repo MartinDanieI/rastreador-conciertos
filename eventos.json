@@ -790,6 +790,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/camilo-tour-2027-bogota-0": {
+      "fuente": "tuboleta",
+      "artista": "CAMILO",
+      "evento": "CAMILO | TOUR 2027 - BOGOTÁ",
+      "fecha": "2027-10-24",
+      "hora": "20:00",
+      "ciudad": "Bogotá",
+      "lugar": "El Corazón de Bogotá - Arena",
+      "link": "https://www.tuboleta.com/es/eventos/camilo-tour-2027-bogota-0",
+      "preventa": null,
+      "artista_norm": "camilo",
+      "municipio": null,
+      "detectado": "2026-12-14T15:00:19+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/camilo-tour-2027-bucaramanga": {
       "fuente": "tuboleta",
       "artista": "CAMILO",
