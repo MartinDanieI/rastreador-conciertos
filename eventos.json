@@ -3369,6 +3369,26 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/menudo-aniversario-50": {
+      "fuente": "tuboleta",
+      "artista": "MENUDO",
+      "evento": "MENUDO | ANIVERSARIO 50 AÑOS",
+      "fecha": "2027-04-24",
+      "hora": "19:00",
+      "ciudad": "Bogotá",
+      "lugar": "El Corazón de Bogotá - Arena",
+      "link": "https://www.tuboleta.com/es/eventos/menudo-aniversario-50",
+      "preventa": "2026-12-21T10:00",
+      "preventas": [
+        {
+          "nombre": "Preventa Bancos AVAL",
+          "inicio": "2026-12-21T10:00"
+        }
+      ],
+      "artista_norm": "menudo",
+      "municipio": null,
+      "detectado": "2026-12-17T16:00:19+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/metal-millennium-ciclo-de-metal-nacional": {
       "fuente": "tuboleta",
       "artista": "METAL MILLENNIUM : CICLO DE METAL NACIONAL",
@@ -4135,6 +4155,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/silvestre-dangond-vivir-bonito-valledupar": {
+      "fuente": "tuboleta",
+      "artista": "Silvestre Dangond",
+      "evento": "SILVESTRE DANGOND | VIVIR BONITO - VALLEDUPAR",
+      "fecha": "2027-06-04",
+      "hora": "19:00",
+      "ciudad": "Valledupar",
+      "lugar": "Parque de la Leyenda Vallenata",
+      "link": "https://www.tuboleta.com/es/eventos/silvestre-dangond-vivir-bonito-valledupar",
+      "preventa": null,
+      "artista_norm": "silvestre dangond",
+      "municipio": null,
+      "detectado": "2026-12-17T16:00:19+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/sinfonia-fantastica-de-hector-berlioz": {
       "fuente": "tuboleta",
