@@ -3379,14 +3379,14 @@
       "lugar": "El Corazón de Bogotá - Arena",
       "link": "https://www.tuboleta.com/es/eventos/menudo-aniversario-50",
       "preventa": "2026-12-21T10:00",
+      "artista_norm": "menudo",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa Bancos AVAL",
           "inicio": "2026-12-21T10:00"
         }
       ],
-      "artista_norm": "menudo",
-      "municipio": null,
       "detectado": "2026-12-17T16:00:19+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/metal-millennium-ciclo-de-metal-nacional": {
