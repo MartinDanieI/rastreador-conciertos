@@ -2108,6 +2108,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/grupo-gale-35": {
+      "fuente": "tuboleta",
+      "artista": "GRUPO GALÉ - 35 AÑOS",
+      "evento": "GRUPO GALÉ - 35 AÑOS",
+      "fecha": "2027-02-19",
+      "hora": "19:30",
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Colsubsidio",
+      "link": "https://www.tuboleta.com/es/eventos/grupo-gale-35",
+      "preventa": null,
+      "artista_norm": "grupo gale 35 anos",
+      "municipio": null,
+      "detectado": "2026-12-18T20:00:28+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/guaguanco-sessions-13": {
       "fuente": "tuboleta",
       "artista": "GUAGUANCÓ SESSIONS #13",
