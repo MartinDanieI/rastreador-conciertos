@@ -643,6 +643,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/beto-villa-carnaval-de-barranquilla": {
+      "fuente": "tuboleta",
+      "artista": "BETO VILLA CARNAVAL DE BARRANQUILLA",
+      "evento": "BETO VILLA CARNAVAL DE BARRANQUILLA",
+      "fecha": "2027-01-30",
+      "hora": "19:30",
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Colsubsidio",
+      "link": "https://www.tuboleta.com/es/eventos/beto-villa-carnaval-de-barranquilla",
+      "preventa": null,
+      "artista_norm": "beto villa carnaval de barranquilla",
+      "municipio": null,
+      "detectado": "2026-12-18T19:00:48+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/brian-isaacs-y-yannick-rafalimanana": {
       "fuente": "tuboleta",
       "artista": "Brian Isaacs y Yannick Rafalimanana",
