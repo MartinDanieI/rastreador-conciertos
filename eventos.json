@@ -1959,6 +1959,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/gato-e-monte-lolabum": {
+      "fuente": "tuboleta",
+      "artista": "GATO 'E MONTE - LOLABÚM",
+      "evento": "GATO 'E MONTE - LOLABÚM",
+      "fecha": "2027-02-05",
+      "hora": "19:30",
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Colsubsidio",
+      "link": "https://www.tuboleta.com/es/eventos/gato-e-monte-lolabum",
+      "preventa": null,
+      "artista_norm": "gato e monte lolabum",
+      "municipio": null,
+      "detectado": "2026-12-18T19:30:12+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/geneva-camerata": {
       "fuente": "tuboleta",
       "artista": "GENEVA CAMERATA",
@@ -2093,6 +2107,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/guaguanco-sessions-13": {
+      "fuente": "tuboleta",
+      "artista": "GUAGUANCÓ SESSIONS #13",
+      "evento": "GUAGUANCÓ SESSIONS #13",
+      "fecha": "2027-02-02",
+      "hora": "19:00",
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Colsubsidio",
+      "link": "https://www.tuboleta.com/es/eventos/guaguanco-sessions-13",
+      "preventa": null,
+      "artista_norm": "guaguanco sessions 13",
+      "municipio": null,
+      "detectado": "2026-12-18T19:30:12+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/guaro-guaro-guaro-una-noche-con-el-andariego": {
       "fuente": "tuboleta",
