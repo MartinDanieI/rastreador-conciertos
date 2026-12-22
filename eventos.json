@@ -1,5 +1,5 @@
 {
-  "latido": "2026-12-21",
+  "latido": "2026-12-22",
   "fallas": {},
   "eventos": {
     "tuboleta:https://www.tuboleta.com/es/eventos/01-gran-concierto-de-apertura": {
@@ -3753,6 +3753,55 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/omar-courtz-por-si-manana-no-estoy-2027-bogota": {
+      "fuente": "tuboleta",
+      "artista": "OMAR COURTZ",
+      "evento": "OMAR COURTZ | POR SI MAÑANA NO ESTOY 2027 - BOGOTÁ",
+      "fecha": "2027-02-12",
+      "hora": "21:00",
+      "ciudad": "Bogotá",
+      "lugar": "El Corazón de Bogotá - Arena",
+      "link": "https://www.tuboleta.com/es/eventos/omar-courtz-por-si-manana-no-estoy-2027-bogota",
+      "preventa": "2026-12-22T10:00",
+      "preventas": [
+        {
+          "nombre": "Preventa Fans",
+          "inicio": "2026-12-22T10:00"
+        }
+      ],
+      "artista_norm": "omar courtz",
+      "municipio": null,
+      "detectado": "2026-12-22T14:56:05+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/omar-courtz-por-si-manana-no-estoy-2027-medellin": {
+      "fuente": "tuboleta",
+      "artista": "Omar Courtz",
+      "evento": "OMAR COURTZ | POR SI MAÑANA NO ESTOY 2027 - MEDELLÍN",
+      "fecha": "2027-02-13",
+      "hora": "21:00",
+      "ciudad": "Medellín",
+      "lugar": "DAVIarena",
+      "link": "https://www.tuboleta.com/es/eventos/omar-courtz-por-si-manana-no-estoy-2027-medellin",
+      "preventa": "2026-12-22T10:00",
+      "precio_desde": 115400,
+      "preventas": [
+        {
+          "nombre": "Preventa DAVIarena Desde el",
+          "inicio": "2026-12-22T10:00"
+        },
+        {
+          "nombre": "Preventa DAVIarena va del",
+          "inicio": "2026-12-22T10:00"
+        },
+        {
+          "nombre": "Preventa Fans Desde el",
+          "inicio": "2026-12-24T10:00"
+        }
+      ],
+      "artista_norm": "omar courtz",
+      "municipio": null,
+      "detectado": "2026-12-22T14:56:05+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/orquesta-filarmonica-de-bogota-8": {
       "fuente": "tuboleta",
