@@ -3120,6 +3120,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/lido-pimienta": {
+      "fuente": "tuboleta",
+      "artista": "LIDO PIMIENTA",
+      "evento": "LIDO PIMIENTA",
+      "fecha": "2027-03-06",
+      "hora": "19:30",
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Colsubsidio",
+      "link": "https://www.tuboleta.com/es/eventos/lido-pimienta",
+      "preventa": null,
+      "artista_norm": "lido pimienta",
+      "municipio": null,
+      "detectado": "2026-12-22T00:26:06+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/litineraire-shape-sound-come": {
       "fuente": "tuboleta",
       "artista": "L'Itinéraire - The Shape of Sound to Come",
