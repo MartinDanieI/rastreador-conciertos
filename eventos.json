@@ -2722,6 +2722,8 @@
       "lugar": "El Corazón de Bogotá - Arena",
       "link": "https://www.tuboleta.com/es/eventos/la-cantina-de-sirvalo-pues-noche-de-leyendas",
       "preventa": "2026-12-22T15:00",
+      "artista_norm": "la cantina de sirvalo pues",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa Fieles",
@@ -2732,8 +2734,6 @@
           "inicio": "2026-12-22T15:00"
         }
       ],
-      "artista_norm": "la cantina de sirvalo pues",
-      "municipio": null,
       "detectado": "2026-12-22T20:49:12+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/la-catedral-del-sonido-0": {
