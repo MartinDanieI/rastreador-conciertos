@@ -1306,14 +1306,14 @@
       "lugar": "Estadio Metropolitano Roberto Meléndez",
       "link": "https://www.tuboleta.com/es/eventos/coronacion-de-los-reyes-del-carnaval-2027",
       "preventa": "2026-12-23T16:00",
+      "artista_norm": "coronacion de los reyes del carnaval 2027",
+      "municipio": null,
       "preventas": [
         {
           "nombre": "Preventa Davivienda",
           "inicio": "2026-12-23T16:00"
         }
       ],
-      "artista_norm": "coronacion de los reyes del carnaval 2027",
-      "municipio": null,
       "detectado": "2026-12-24T01:51:01+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/cristian-mateo-ramirez-colombia-piano": {
