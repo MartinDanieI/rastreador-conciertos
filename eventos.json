@@ -1296,6 +1296,26 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/coronacion-de-los-reyes-del-carnaval-2027": {
+      "fuente": "tuboleta",
+      "artista": "CORONACIÓN DE LOS REYES DEL CARNAVAL 2027",
+      "evento": "CORONACIÓN DE LOS REYES DEL CARNAVAL 2027",
+      "fecha": "2027-02-05",
+      "hora": "19:00",
+      "ciudad": "Barranquilla",
+      "lugar": "Estadio Metropolitano Roberto Meléndez",
+      "link": "https://www.tuboleta.com/es/eventos/coronacion-de-los-reyes-del-carnaval-2027",
+      "preventa": "2026-12-23T16:00",
+      "preventas": [
+        {
+          "nombre": "Preventa Davivienda",
+          "inicio": "2026-12-23T16:00"
+        }
+      ],
+      "artista_norm": "coronacion de los reyes del carnaval 2027",
+      "municipio": null,
+      "detectado": "2026-12-24T01:51:01+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/cristian-mateo-ramirez-colombia-piano": {
       "fuente": "tuboleta",
       "artista": "Cristian Mateo Ramírez (Colombia), piano",
@@ -4437,9 +4457,11 @@
       "fecha": "2027-02-06",
       "hora": "19:00",
       "ciudad": "Barranquilla",
-      "lugar": "Estadio Metropolitano",
+      "lugar": "Estadio Metropolitano Roberto Meléndez",
       "link": "https://www.tuboleta.com/es/eventos/supermetro-concierto-de-carnaval-2027",
       "preventa": "2026-12-23T16:00",
+      "artista_norm": "pitbull",
+      "municipio": null,
       "precio_desde": 132800,
       "preventas": [
         {
@@ -4455,8 +4477,6 @@
           "inicio": "2026-12-26T10:00"
         }
       ],
-      "artista_norm": "pitbull",
-      "municipio": null,
       "detectado": "2026-12-23T21:16:54+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/swiss-piano-trio-suiza-trio-con-piano": {
