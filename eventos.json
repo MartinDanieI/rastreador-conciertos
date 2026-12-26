@@ -4450,6 +4450,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/super-metro-concierto-2027": {
+      "fuente": "tuboleta",
+      "artista": "SÚPER METRO CONCIERTO 2027",
+      "evento": "SÚPER METRO CONCIERTO 2027",
+      "fecha": "2027-02-06",
+      "hora": null,
+      "ciudad": "Barranquilla",
+      "lugar": "Estadio Metropolitano",
+      "link": "https://www.tuboleta.com/es/eventos/super-metro-concierto-2027",
+      "preventa": null,
+      "artista_norm": "super metro concierto 2027",
+      "municipio": null,
+      "detectado": "2026-12-26T19:23:21+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/supermetro-concierto-de-carnaval-2027": {
       "fuente": "tuboleta",
       "artista": "Pitbull",
