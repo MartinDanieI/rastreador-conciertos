@@ -942,6 +942,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/carnaval-de-los-ninos-2027-lectura-del-bando-y-coronacion": {
+      "fuente": "tuboleta",
+      "artista": "Isabella Daes",
+      "evento": "CARNAVAL DE LOS NIÑOS 2027 | LECTURA DEL BANDO Y CORONACIÓN",
+      "fecha": "2027-01-17",
+      "hora": null,
+      "ciudad": "Barranquilla",
+      "lugar": "Estadio Romelio Martinez",
+      "link": "https://www.tuboleta.com/es/eventos/carnaval-de-los-ninos-2027-lectura-del-bando-y-coronacion",
+      "preventa": null,
+      "artista_norm": "isabella daes",
+      "municipio": null,
+      "detectado": "2026-12-29T23:28:43+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/catalyst-quartet-estados-unidos-cuarteto-de-cuerdas": {
       "fuente": "tuboleta",
       "artista": "Catalyst Quartet (Estados Unidos), cuarteto de cuerdas",
@@ -2273,6 +2287,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/herencia-de-timbiqui-2": {
+      "fuente": "tuboleta",
+      "artista": "HERENCIA DE TIMBIQUÍ",
+      "evento": "HERENCIA DE TIMBIQUÍ",
+      "fecha": "2027-03-19",
+      "hora": "19:30",
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Colsubsidio",
+      "link": "https://www.tuboleta.com/es/eventos/herencia-de-timbiqui-2",
+      "preventa": null,
+      "artista_norm": "herencia de timbiqui",
+      "municipio": null,
+      "detectado": "2026-12-29T23:28:43+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/inocencia-e-intuicion-0": {
       "fuente": "tuboleta",
