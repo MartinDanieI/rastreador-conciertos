@@ -272,6 +272,90 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota": {
+      "fuente": "tuboleta",
+      "artista": "Agrupaciones Filarmónicas de la Filarmónica de",
+      "evento": "Agrupaciones Filarmónicas de la Filarmónica de Bogotá",
+      "fecha": "2027-07-18",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota",
+      "preventa": null,
+      "artista_norm": "agrupaciones filarmonicas de la filarmonica de",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-0": {
+      "fuente": "tuboleta",
+      "artista": "Agrupaciones Filarmónicas de la Filarmónica de",
+      "evento": "Agrupaciones Filarmónicas de la Filarmónica de Bogotá",
+      "fecha": "2027-05-23",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-0",
+      "preventa": null,
+      "artista_norm": "agrupaciones filarmonicas de la filarmonica de",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-1": {
+      "fuente": "tuboleta",
+      "artista": "Agrupaciones Filarmónicas de la Filarmónica de",
+      "evento": "Agrupaciones Filarmónicas de la Filarmónica de Bogotá",
+      "fecha": "2027-06-20",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-1",
+      "preventa": null,
+      "artista_norm": "agrupaciones filarmonicas de la filarmonica de",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-2": {
+      "fuente": "tuboleta",
+      "artista": "Agrupaciones Filarmónicas de la Filarmónica de",
+      "evento": "Agrupaciones Filarmónicas de la Filarmónica de Bogotá",
+      "fecha": "2027-11-21",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-2",
+      "preventa": null,
+      "artista_norm": "agrupaciones filarmonicas de la filarmonica de",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-3": {
+      "fuente": "tuboleta",
+      "artista": "Agrupaciones Filarmónicas de la Filarmónica de",
+      "evento": "Agrupaciones Filarmónicas de la Filarmónica de Bogotá",
+      "fecha": "2027-09-19",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-3",
+      "preventa": null,
+      "artista_norm": "agrupaciones filarmonicas de la filarmonica de",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-4": {
+      "fuente": "tuboleta",
+      "artista": "Agrupaciones Filarmónicas de la Filarmónica de",
+      "evento": "Agrupaciones Filarmónicas de la Filarmónica de Bogotá",
+      "fecha": "2027-08-15",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/agrupaciones-filarmonicas-de-la-filarmonica-de-bogota-4",
+      "preventa": null,
+      "artista_norm": "agrupaciones filarmonicas de la filarmonica de",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/alcolirykoz-el-remate-2026-bogota": {
       "fuente": "tuboleta",
       "artista": "ALCOLIRYKOZ",
@@ -536,6 +620,20 @@
       ],
       "detectado": "2026-12-02T15:00:19+00:00"
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/bach-en-guitarra-las-variaciones-goldberg": {
+      "fuente": "tuboleta",
+      "artista": "Bach en guitarra: las Variaciones Goldberg",
+      "evento": "Bach en guitarra: las Variaciones Goldberg",
+      "fecha": "2027-09-09",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/bach-en-guitarra-las-variaciones-goldberg",
+      "preventa": null,
+      "artista_norm": "bach en guitarra las variaciones goldberg",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/bach-mozart-no-5-orquesta-de-camara-de-mujeres": {
       "fuente": "tuboleta",
       "artista": "Bach a Mozart No. 5 Orquesta de Cámara de Mujeres",
@@ -601,6 +699,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/beatriz-felicio-festival-de-fado-2027": {
+      "fuente": "tuboleta",
+      "artista": "Beatriz Felício - Festival de Fado 2027",
+      "evento": "Beatriz Felício - Festival de Fado 2027",
+      "fecha": "2027-11-21",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/beatriz-felicio-festival-de-fado-2027",
+      "preventa": null,
+      "artista_norm": "beatriz felicio festival de fado 2027",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/beele-borondo-tour-2026-medellin": {
       "fuente": "tuboleta",
       "artista": "Beéle",
@@ -642,6 +754,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/beethoven-en-tres-esquinas": {
+      "fuente": "tuboleta",
+      "artista": "Beethoven en tres esquinas",
+      "evento": "Beethoven en tres esquinas",
+      "fecha": "2027-10-07",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/beethoven-en-tres-esquinas",
+      "preventa": null,
+      "artista_norm": "beethoven en tres esquinas",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/beth-gibbons-lives-outgrown-colombia-2027": {
       "fuente": "tuboleta",
       "artista": "BETH GIBBONS",
@@ -670,6 +796,20 @@
       "artista_norm": "beto villa carnaval de barranquilla",
       "municipio": null,
       "detectado": "2026-12-18T19:00:48+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/botero-delgado": {
+      "fuente": "tuboleta",
+      "artista": "Botero Delgado",
+      "evento": "Botero Delgado",
+      "fecha": "2027-02-20",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/botero-delgado",
+      "preventa": null,
+      "artista_norm": "botero delgado",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/brian-isaacs-y-yannick-rafalimanana": {
       "fuente": "tuboleta",
@@ -1044,6 +1184,48 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/cineconcierto-del-bogota-international-film-festival-biff": {
+      "fuente": "tuboleta",
+      "artista": "CineConcierto del Bogotá International Film Festival BIFF",
+      "evento": "CineConcierto del Bogotá International Film Festival BIFF",
+      "fecha": "2027-10-12",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/cineconcierto-del-bogota-international-film-festival-biff",
+      "preventa": null,
+      "artista_norm": "cineconcierto del bogota international film festival biff",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/circulo-colombiano-de-musica-contemporanea-4": {
+      "fuente": "tuboleta",
+      "artista": "Círculo Colombiano de Música Contemporánea",
+      "evento": "Círculo Colombiano de Música Contemporánea",
+      "fecha": "2027-08-11",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/circulo-colombiano-de-musica-contemporanea-4",
+      "preventa": null,
+      "artista_norm": "circulo colombiano de musica contemporanea",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/circulo-colombiano-de-musica-contemporanea-5": {
+      "fuente": "tuboleta",
+      "artista": "Círculo Colombiano de Música Contemporánea",
+      "evento": "Círculo Colombiano de Música Contemporánea",
+      "fecha": "2027-04-28",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/circulo-colombiano-de-musica-contemporanea-5",
+      "preventa": null,
+      "artista_norm": "circulo colombiano de musica contemporanea",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/clasicos-navidenos-1": {
       "fuente": "tuboleta",
@@ -1574,6 +1756,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/ecos-de-beethoven": {
+      "fuente": "tuboleta",
+      "artista": "Ecos de Beethoven",
+      "evento": "Ecos de Beethoven",
+      "fecha": "2027-05-09",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/ecos-de-beethoven",
+      "preventa": null,
+      "artista_norm": "ecos de beethoven",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/el-cartel-del-chupe-y-del-guaro-navideno-2026": {
       "fuente": "tuboleta",
       "artista": "EL CARTEL DEL CHUPE Y DEL GUARO NAVIDEÑO 2026",
@@ -1783,6 +1979,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/el-tiple-viajero-entre-continentes": {
+      "fuente": "tuboleta",
+      "artista": "El tiple: viajero entre continentes",
+      "evento": "El tiple: viajero entre continentes",
+      "fecha": "2027-04-11",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/el-tiple-viajero-entre-continentes",
+      "preventa": null,
+      "artista_norm": "el tiple viajero entre continentes",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/el-universo-de-bruckner": {
       "fuente": "tuboleta",
       "artista": "El universo de Bruckner",
@@ -1976,6 +2186,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/filarmonica-joven-de-colombia-1": {
+      "fuente": "tuboleta",
+      "artista": "Filarmónica Joven de Colombia",
+      "evento": "Filarmónica Joven de Colombia",
+      "fecha": "2027-08-03",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/filarmonica-joven-de-colombia-1",
+      "preventa": null,
+      "artista_norm": "filarmonica joven de colombia",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/fin-de-ano-con-los-corraleros-de-majagual": {
       "fuente": "tuboleta",
       "artista": "Fin de año con Los Corraleros de Majagual",
@@ -1991,6 +2215,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/final-del-ii-concurso-internacional-de-violin": {
+      "fuente": "tuboleta",
+      "artista": "Final del II Concurso Internacional de Violín",
+      "evento": "Final del II Concurso Internacional de Violín",
+      "fecha": "2027-06-20",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/final-del-ii-concurso-internacional-de-violin",
+      "preventa": null,
+      "artista_norm": "final del ii concurso internacional de violin",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/fonseca-antes-que-el-tiempo-se-vaya-tour-medellin": {
       "fuente": "tuboleta",
       "artista": "FONSECA",
@@ -2005,6 +2243,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/fundacion-nacional-batuta-0": {
+      "fuente": "tuboleta",
+      "artista": "Fundación Nacional Batuta",
+      "evento": "Fundación Nacional Batuta",
+      "fecha": "2027-08-01",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/fundacion-nacional-batuta-0",
+      "preventa": null,
+      "artista_norm": "fundacion nacional batuta",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/gala-de-zarzuela": {
       "fuente": "tuboleta",
@@ -2184,6 +2436,20 @@
       "municipio": null,
       "detectado": "2026-12-18T20:00:28+00:00"
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/grupo-musical-colombia-negra": {
+      "fuente": "tuboleta",
+      "artista": "Grupo Musical Colombia Negra",
+      "evento": "Grupo Musical Colombia Negra",
+      "fecha": "2027-05-07",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/grupo-musical-colombia-negra",
+      "preventa": null,
+      "artista_norm": "grupo musical colombia negra",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/guaguanco-sessions-13": {
       "fuente": "tuboleta",
       "artista": "GUAGUANCÓ SESSIONS #13",
@@ -2302,6 +2568,20 @@
       "municipio": null,
       "detectado": "2026-12-29T23:28:43+00:00"
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/homenaje-edvard-grieg-orquesta-filarmonica-de-bogota": {
+      "fuente": "tuboleta",
+      "artista": "Homenaje a Edvard Grieg - Orquesta Filarmónica de",
+      "evento": "Homenaje a Edvard Grieg - Orquesta Filarmónica de Bogotá",
+      "fecha": "2027-09-19",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/homenaje-edvard-grieg-orquesta-filarmonica-de-bogota",
+      "preventa": null,
+      "artista_norm": "homenaje a edvard grieg orquesta filarmonica de",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/inocencia-e-intuicion-0": {
       "fuente": "tuboleta",
       "artista": "Inocencia e intuición",
@@ -2346,6 +2626,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/ix-festival-interviolas-bogota": {
+      "fuente": "tuboleta",
+      "artista": "IX Festival Interviolas",
+      "evento": "IX Festival Interviolas Bogotá",
+      "fecha": "2027-10-24",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/ix-festival-interviolas-bogota",
+      "preventa": null,
+      "artista_norm": "ix festival interviolas",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/jacob-hernandez-colombia-violonchelo": {
       "fuente": "tuboleta",
@@ -2641,6 +2935,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/katia-guerreiro-festival-de-fado-2027": {
+      "fuente": "tuboleta",
+      "artista": "Katia Guerreiro - Festival de Fado 2027",
+      "evento": "Katia Guerreiro - Festival de Fado 2027",
+      "fecha": "2027-11-20",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/katia-guerreiro-festival-de-fado-2027",
+      "preventa": null,
+      "artista_norm": "katia guerreiro festival de fado 2027",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/katie-james-bajo-mi-corteza": {
       "fuente": "tuboleta",
@@ -3131,6 +3439,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/lanzamiento-del-53deg-festival-de-musica-andina-colombiana": {
+      "fuente": "tuboleta",
+      "artista": "Lanzamiento del 53.° Festival de Música Andina Colombiana",
+      "evento": "Lanzamiento del 53.° Festival de Música Andina Colombiana",
+      "fecha": "2027-04-18",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/lanzamiento-del-53deg-festival-de-musica-andina-colombiana",
+      "preventa": null,
+      "artista_norm": "lanzamiento del 53 festival de musica andina colombiana",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/lanzamiento-del-60deg-festival-de-la-leyenda-vallenata": {
       "fuente": "tuboleta",
       "artista": "Lanzamiento del 60.° Festival de la Leyenda Vallenata",
@@ -3145,6 +3467,34 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/lanzamiento-del-xxxi-festival-de-musica-del-pacifico": {
+      "fuente": "tuboleta",
+      "artista": "Lanzamiento del XXXI Festival de Música del Pacífico",
+      "evento": "Lanzamiento del XXXI Festival de Música del Pacífico",
+      "fecha": "2027-06-05",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/lanzamiento-del-xxxi-festival-de-musica-del-pacifico",
+      "preventa": null,
+      "artista_norm": "lanzamiento del xxxi festival de musica del pacifico",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/las-anez-0": {
+      "fuente": "tuboleta",
+      "artista": "Las Áñez",
+      "evento": "Las Áñez",
+      "fecha": "2027-03-19",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/las-anez-0",
+      "preventa": null,
+      "artista_norm": "las anez",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/las-canciones-de-mi-tierra": {
       "fuente": "tuboleta",
@@ -3477,6 +3827,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/maria-cristina-plata": {
+      "fuente": "tuboleta",
+      "artista": "María Cristina Plata",
+      "evento": "María Cristina Plata",
+      "fecha": "2027-10-23",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/maria-cristina-plata",
+      "preventa": null,
+      "artista_norm": "maria cristina plata",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/mariana-clavijo-y-juan-carlos-de-la-pava-colombia": {
       "fuente": "tuboleta",
       "artista": "Mariana Clavijo y Juan Carlos de la Pava (Colombia)",
@@ -3491,6 +3855,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/marta-gomez": {
+      "fuente": "tuboleta",
+      "artista": "Marta Gómez",
+      "evento": "Marta Gómez",
+      "fecha": "2027-05-08",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/marta-gomez",
+      "preventa": null,
+      "artista_norm": "marta gomez",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/martin-garrix-americas-tour-bogota": {
       "fuente": "tuboleta",
@@ -3646,6 +4024,20 @@
       "municipio": null,
       "detectado": "2026-12-01T16:30:30+00:00"
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/missa-solemnis-de-beethoven": {
+      "fuente": "tuboleta",
+      "artista": "Missa solemnis, de Beethoven",
+      "evento": "Missa solemnis, de Beethoven",
+      "fecha": "2027-10-03",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/missa-solemnis-de-beethoven",
+      "preventa": null,
+      "artista_norm": "missa solemnis de beethoven",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/movimiento-orginal-aniversario-20": {
       "fuente": "tuboleta",
       "artista": "MOVIMIENTO ORIGINAL",
@@ -3659,6 +4051,20 @@
       "artista_norm": "movimiento original",
       "municipio": null,
       "detectado": "2026-11-26T17:00:16+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/musica-ficta": {
+      "fuente": "tuboleta",
+      "artista": "Música Ficta",
+      "evento": "Música Ficta",
+      "fecha": "2027-06-17",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/musica-ficta",
+      "preventa": null,
+      "artista_norm": "musica ficta",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/nadie-me-quita-lo-bailao": {
       "fuente": "tuboleta",
@@ -3704,6 +4110,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/navidad-colombiana-en-familia": {
+      "fuente": "tuboleta",
+      "artista": "Navidad colombiana en familia",
+      "evento": "Navidad colombiana en familia",
+      "fecha": "2027-11-20",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/navidad-colombiana-en-familia",
+      "preventa": null,
+      "artista_norm": "navidad colombiana en familia",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/navidad-filarmonica": {
       "fuente": "tuboleta",
       "artista": "Navidad Filarmónica",
@@ -3718,6 +4138,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/navidad-filarmonica-0": {
+      "fuente": "tuboleta",
+      "artista": "Navidad Filarmónica",
+      "evento": "Navidad Filarmónica",
+      "fecha": "2027-12-15",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/navidad-filarmonica-0",
+      "preventa": null,
+      "artista_norm": "navidad filarmonica",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/navidad-filarmonica-gala-benefica-fundacion-cran-0": {
       "fuente": "tuboleta",
@@ -3836,6 +4270,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/nuestra-huella-en-la-musica": {
+      "fuente": "tuboleta",
+      "artista": "Nuestra huella en la música",
+      "evento": "Nuestra huella en la música",
+      "fecha": "2027-09-02",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/nuestra-huella-en-la-musica",
+      "preventa": null,
+      "artista_norm": "nuestra huella en la musica",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/ocaso-brass-ensamble-colombia-quinteto-de-metales": {
       "fuente": "tuboleta",
@@ -3976,6 +4424,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/oscar-acevedo-big-band": {
+      "fuente": "tuboleta",
+      "artista": "Oscar Acevedo Big Band",
+      "evento": "Oscar Acevedo Big Band",
+      "fecha": "2027-07-25",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Mayor Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/oscar-acevedo-big-band",
+      "preventa": null,
+      "artista_norm": "oscar acevedo big band",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/oswaldo-narvaez-colombia-percusion": {
       "fuente": "tuboleta",
       "artista": "Oswaldo Narváez (Colombia), percusión",
@@ -4064,6 +4526,20 @@
       "municipio": null,
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/piangua": {
+      "fuente": "tuboleta",
+      "artista": "Piangua",
+      "evento": "Piangua",
+      "fecha": "2027-02-06",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/piangua",
+      "preventa": null,
+      "artista_norm": "piangua",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     },
     "tuboleta:https://www.tuboleta.com/es/eventos/piso-21-y-juan-duque-un-plancito-en-el-21": {
       "fuente": "tuboleta",
@@ -4765,6 +5241,20 @@
       "detectado": "2026-11-21T03:26:54+00:00",
       "linea_base": true
     },
+    "tuboleta:https://www.tuboleta.com/es/eventos/uran-zu-una-mirada-poliedrica-la-musica-vasca": {
+      "fuente": "tuboleta",
+      "artista": "uran-zu - Una mirada poliédrica a la música vasca",
+      "evento": "uran-zu - Una mirada poliédrica a la música vasca",
+      "fecha": "2027-08-14",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/uran-zu-una-mirada-poliedrica-la-musica-vasca",
+      "preventa": null,
+      "artista_norm": "uran zu una mirada poliedrica a la musica vasca",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
+    },
     "tuboleta:https://www.tuboleta.com/es/eventos/vicky-chow-estados-unidos-piano": {
       "fuente": "tuboleta",
       "artista": "Vicky Chow (Estados Unidos), piano",
@@ -4793,6 +5283,20 @@
       "artista_norm": "vivir asi es morir de amor",
       "municipio": null,
       "detectado": "2026-11-26T14:30:14+00:00"
+    },
+    "tuboleta:https://www.tuboleta.com/es/eventos/wuilmer-lopez": {
+      "fuente": "tuboleta",
+      "artista": "Wuilmer López",
+      "evento": "Wuilmer López",
+      "fecha": "2027-11-06",
+      "hora": null,
+      "ciudad": "Bogotá",
+      "lugar": "Teatro Estudio - Julio Mario Santo Domingo",
+      "link": "https://www.tuboleta.com/es/eventos/wuilmer-lopez",
+      "preventa": null,
+      "artista_norm": "wuilmer lopez",
+      "municipio": null,
+      "detectado": "2027-01-01T09:39:25+00:00"
     }
   }
 }
